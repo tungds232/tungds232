@@ -19,7 +19,7 @@
 
 I independently operate a production AI platform serving **465 users (100+ daily active)**, and build indie SaaS products end-to-end on a self-hosted Kubernetes homelab.
 
-📫 **tungds232@gmail.com** · 🌐 [tungds232.com](https://tungds232.com)
+📫 **tungds232@gmail.com** · 🌐 [portfolio.tungds232.com](https://portfolio.tungds232.com)
 
 ---
 
